@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Murru;Marco;;;
+FN:Marco Murru
+ORG:Studio Legale Marco Murru
+TITLE:Avvocato
+TEL;TYPE=CELL:+393479337844
+EMAIL;TYPE=INTERNET,WORK:avv.marcomurru@gmail.com
+ADR;TYPE=WORK:;;Via Salvatore Ficili n.5;Tolentino;Macerata;62029;Italia
+END:VCARD
